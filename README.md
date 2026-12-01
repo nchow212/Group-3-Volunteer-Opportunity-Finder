@@ -12,7 +12,8 @@ The workflow starts with the AI prompt that tells Gemini to write a short Englis
 The AI prompt: 
     <img width="1624" height="106" alt="Project 3 Milestone 2  (1)" src="https://github.com/user-attachments/assets/71b9e887-6799-44b6-a6ea-febbcda4b96d" />
 The User input:
-    <img width="735" height="109" alt="Project 3 Milestone 2 " src="https://github.com/user-attachments/assets/22aa2a03-913b-49e8-abdd-f8c623938ada" />
+   
+<img width="735" height="109" alt="Project 3 Milestone 2 " src="https://github.com/user-attachments/assets/22aa2a03-913b-49e8-abdd-f8c623938ada" />
   
 
 
