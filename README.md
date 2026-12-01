@@ -18,8 +18,9 @@ The User input:
 The test case was an example where the system lacked information. The input was, “I want to volunteer with animals,” but it did not include the user’s location or the tasks that user wanted to perform. This problem was resolved by modifying the system instructions where it asks the user for their location and interests before providing specific recommendations. The initial response also provided some general recommendations included local animal shelters, ASPCA, and wildlife rehabilitation centers, while also telling the user to verify volunteering opportunities at these places.
 
 Edge Case Test:
-    <img width="858" height="68" alt="Project 3 Milestone 2  (2)" src="https://github.com/user-attachments/assets/74a24bdc-e854-41b6-a316-e63a6305185c" />
-    <img width="1701" height="291" alt="Project 3 Milestone 2  (3)" src="https://github.com/user-attachments/assets/5e989d55-4eef-46b2-9900-8ac3fa9913e4" />
+   
+<img width="858" height="68" alt="Project 3 Milestone 2  (2)" src="https://github.com/user-attachments/assets/74a24bdc-e854-41b6-a316-e63a6305185c" />
+<img width="1701" height="291" alt="Project 3 Milestone 2  (3)" src="https://github.com/user-attachments/assets/5e989d55-4eef-46b2-9900-8ac3fa9913e4" />
 
 
 Oversight and Tradeoff — 
