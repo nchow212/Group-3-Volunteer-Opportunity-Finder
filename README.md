@@ -1,19 +1,13 @@
 # Group-3-Volunteer-Opportunity-Finder
 Project Overview
-*Problem -
-    Who is affected?: New people who want to start volunteering.
-    What specifically breaks down for them today?: Lack of ready available information, like what do I search or how is this something I         will enjoy.
 
 Volunteers find it hard to get matched based on their location, interests, schedule, means of transportation, and ability level. Searching from different websites of organizations is time-consuming, and the general list of recommendations might suggest volunteer positions that are too far away, not available, inaccessible, or not related to the interest of the person.
 
 The workflow developed in this lab solves the first part of the problem mentioned above, which is creating a relevant answer to the volunteer request. The current workflow fails when there is not enough information in the request. For instance, the request “I want to volunteer with animals” does not provide any location, favorite animal, schedule, transportation availability, or kind of activities. Without additional restrictions, the AI system will fill in the gaps and make recommendations that cannot be confirmed.
 
-*AI Capability — 
-    Which lab capability addresses the failure point: Text Generation
-    Why does it fit?: It gets prompted and creates a list tailored to the users wants and needs. (in this case interests and locations)
-
-   
 In the project, we used text generation to solve this problem since it can generate a polished version of the request and highlight the pieces of information that are still missing. The text generation AI gets the volunteer request from the resident and a system instruction regarding the drafting policy, and then generates a short response. The AI will act as a drafting assistant and not as the decision maker.
+
+The workflow starts with the AI prompt that tells Gemini to write a short English response for the person looking for volunteer work opportunities. The user input contains their request, their location, and their interest in animal help. Gemini takes this information and generates a list of three possible volunteer opportunities suitable for the person. The user goes through this list and can contacts organizations based on this information.
 
 Workflow — 
     What goes in: The AI prompt: 
@@ -24,7 +18,6 @@ Workflow —
     What comes out: 3 opportunity list pertaining to location and interests.
     Who acts on the output?: The user by looking at the opportunity list and using the info to join those volunteer opportunities.
 
-The workflow starts with the AI prompt that tells Gemini to write a short English response for the person looking for volunteer work opportunities. The user input contains their request, their location, and their interest in animal help. Gemini takes this information and generates a list of three possible volunteer opportunities suitable for the person. The user goes through this list and can contacts organizations based on this information.
 
 Edge Case Test— One specific failure that you chose to address after edge case test:
     We tested the missing data edge case:
