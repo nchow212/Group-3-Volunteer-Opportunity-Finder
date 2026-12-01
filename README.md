@@ -9,14 +9,11 @@ In the project, we used text generation to solve this problem since it can gener
 
 The workflow starts with the AI prompt that tells Gemini to write a short English response for the person looking for volunteer work opportunities. The user input contains their request, their location, and their interest in animal help. Gemini takes this information and generates a list of three possible volunteer opportunities suitable for the person. The user goes through this list and can contacts organizations based on this information.
 
-Workflow — 
-    What goes in: The AI prompt: 
+The AI prompt: 
     <img width="1624" height="106" alt="Project 3 Milestone 2  (1)" src="https://github.com/user-attachments/assets/71b9e887-6799-44b6-a6ea-febbcda4b96d" />
     and the User input:
     <img width="735" height="109" alt="Project 3 Milestone 2 " src="https://github.com/user-attachments/assets/22aa2a03-913b-49e8-abdd-f8c623938ada" />
-    What does the AI do: The AI takes the user input and drafts a response within the confines of the prompt.
-    What comes out: 3 opportunity list pertaining to location and interests.
-    Who acts on the output?: The user by looking at the opportunity list and using the info to join those volunteer opportunities.
+  
 
 
 Edge Case Test— One specific failure that you chose to address after edge case test:
