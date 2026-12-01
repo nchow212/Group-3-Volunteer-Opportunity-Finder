@@ -12,6 +12,9 @@ The workflow developed in this lab solves the first part of the problem mentione
     Which lab capability addresses the failure point: Text Generation
     Why does it fit?: It gets prompted and creates a list tailored to the users wants and needs. (in this case interests and locations)
 
+   
+In the project, we used text generation to solve this problem since it can generate a polished version of the request and highlight the pieces of information that are still missing. The text generation AI gets the volunteer request from the resident and a system instruction regarding the drafting policy, and then generates a short response. The AI will act as a drafting assistant and not as the decision maker.
+
 Workflow — 
     What goes in: The AI prompt: 
     <img width="1624" height="106" alt="Project 3 Milestone 2  (1)" src="https://github.com/user-attachments/assets/71b9e887-6799-44b6-a6ea-febbcda4b96d" />
