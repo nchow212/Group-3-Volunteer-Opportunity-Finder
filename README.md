@@ -1,23 +1,27 @@
 # Group-3-Volunteer-Opportunity-Finder
 Project Overview
 Problem -
-    Who is affected?: New people who want to start volunteering
-    What specifically breaks down for them today?: Lack of ready available information, like what do I search or how is this something I         will enjoy
+    Who is affected?: New people who want to start volunteering.
+    What specifically breaks down for them today?: Lack of ready available information, like what do I search or how is this something I         will enjoy.
 
 AI Capability — 
     Which lab capability addresses the failure point: Text Generation
     Why does it fit?: It gets prompted and creates a list tailored to the users wants and needs. (in this case interests and locations)
 
 Workflow — 
-    What goes in: The AI prompt 
+    What goes in: The AI prompt: 
+    <img width="1624" height="106" alt="Project 3 Milestone 2  (1)" src="https://github.com/user-attachments/assets/71b9e887-6799-44b6-a6ea-febbcda4b96d" />
+    and the User input:
     <img width="735" height="109" alt="Project 3 Milestone 2 " src="https://github.com/user-attachments/assets/22aa2a03-913b-49e8-abdd-f8c623938ada" />
+    What does the AI do: The AI takes the user input and drafts a response within the confines of the prompt.
+    What comes out: 3 opportunity list pertaining to location and interests.
+    Who acts on the output?: The user by looking at the opportunity list and using the info to join those volunteer opportunities.
 
-    and the User input
-    What does the AI do:
-    What comes out:
-    Who acts on the output?:
+Edge Case Test— One specific failure that you chose to address after edge case test:
+    We tested the missing data edge case:
+    <img width="858" height="68" alt="Project 3 Milestone 2  (2)" src="https://github.com/user-attachments/assets/74a24bdc-e854-41b6-a316-e63a6305185c" />
+    <img width="1701" height="291" alt="Project 3 Milestone 2  (3)" src="https://github.com/user-attachments/assets/5e989d55-4eef-46b2-9900-8ac3fa9913e4" />
 
-Edge Case Test— One specific failure that you chose to address after edge case test
-
-Oversight and Tradeoff — Where does human review occur? What can be a tradeoff of using AI
-capability in your system (vs. human work)?
+Oversight and Tradeoff — 
+    Where does human review occur?: Checking that information given by the AI is accurate and helpful.
+    What can be a tradeoff of using AI capability in your system (vs. human work)?: It generally finds the most widely available information     so though it can tailor responses to users, the pool of opportunities that it chooses from will be similar and surface level.
