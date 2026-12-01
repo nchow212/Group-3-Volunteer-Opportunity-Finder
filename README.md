@@ -24,6 +24,8 @@ Workflow —
     What comes out: 3 opportunity list pertaining to location and interests.
     Who acts on the output?: The user by looking at the opportunity list and using the info to join those volunteer opportunities.
 
+The workflow starts with the AI prompt that tells Gemini to write a short English response for the person looking for volunteer work opportunities. The user input contains their request, their location, and their interest in animal help. Gemini takes this information and generates a list of three possible volunteer opportunities suitable for the person. The user goes through this list and can contacts organizations based on this information.
+
 Edge Case Test— One specific failure that you chose to address after edge case test:
     We tested the missing data edge case:
     <img width="858" height="68" alt="Project 3 Milestone 2  (2)" src="https://github.com/user-attachments/assets/74a24bdc-e854-41b6-a316-e63a6305185c" />
