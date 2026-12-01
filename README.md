@@ -36,3 +36,5 @@ The test case was an example where the system lacked information. The input was,
 Oversight and Tradeoff — 
     Where does human review occur?: Checking that information given by the AI is accurate and helpful.
     What can be a tradeoff of using AI capability in your system (vs. human work)?: It generally finds the most widely available information     so though it can tailor responses to users, the pool of opportunities that it chooses from will be similar and surface level.
+
+The human review occurs after the AI creates the list of the volunteer opportunities. The person reviewing checks if the information is correct, useful, and relevant to the area where the user is located as well as their interests. The tradeoff of using AI is that it is able to find easily accessible information and respond to the needs of the user, but it may use a rather small number of opportunities. Therefore, the information may be quite similar and not very detailed.
