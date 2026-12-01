@@ -1,6 +1,6 @@
 # Group-3-Volunteer-Opportunity-Finder
 Project Overview
-Problem -
+*Problem -
     Who is affected?: New people who want to start volunteering.
     What specifically breaks down for them today?: Lack of ready available information, like what do I search or how is this something I         will enjoy.
 
@@ -8,7 +8,7 @@ Volunteers find it hard to get matched based on their location, interests, sched
 
 The workflow developed in this lab solves the first part of the problem mentioned above, which is creating a relevant answer to the volunteer request. The current workflow fails when there is not enough information in the request. For instance, the request “I want to volunteer with animals” does not provide any location, favorite animal, schedule, transportation availability, or kind of activities. Without additional restrictions, the AI system will fill in the gaps and make recommendations that cannot be confirmed.
 
-AI Capability — 
+*AI Capability — 
     Which lab capability addresses the failure point: Text Generation
     Why does it fit?: It gets prompted and creates a list tailored to the users wants and needs. (in this case interests and locations)
 
