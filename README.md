@@ -1,4 +1,6 @@
 # Group-3-Volunteer-Opportunity-Finder
+**Presentation:** [Project slides (Canva)](https://www.canva.com/design/DAHceTHZHPU/96f9O27KUAMP0h_Cx4_ltA/edit)
+
 Project Overview
 
 Volunteers find it hard to get matched based on their location, interests, schedule, means of transportation, and ability level. Searching from different websites of organizations is time-consuming, and the general list of recommendations might suggest volunteer positions that are too far away, not available, inaccessible, or not related to the interest of the person.
